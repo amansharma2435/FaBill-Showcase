@@ -6,7 +6,7 @@ FaBill (formerly JBL Billing) handles billing, stock, customer credit and GST re
 
 > Source code is private as this is a commercial product. A demo is available on request.
 
-**Website:** https://fabill-biiling.netlify.app
+**Website:** https://astechy.online
 
 ## Features
 
